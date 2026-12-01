@@ -31,7 +31,7 @@
         <jsbml.osgi.version>1.7.0.20260929-7b28ca71</jsbml.osgi.version>
         <!-- biojava-ontology, embedded as a nested jar for JSBML (org.sbml.jsbml.SBO);
             also passed to BundleJarContentIT, which checks the nested jar by name -->
-        <biojava.version>7.3.0</biojava.version>
+        <biojava.version>7.4.0</biojava.version>
         <!-- JUnit tag-based test selection. By default the "network" (hits web
             services) and "models" (long-running model test suites) tagged tests
             are excluded. Run with -Pall-tests for everything, or select the
@@ -331,13 +331,13 @@
         <dependency>
             <groupId>org.mockito</groupId>
             <artifactId>mockito-core</artifactId>
-            <version>5.24.0</version>
+            <version>5.25.0</version>
             <scope>test</scope>
         </dependency>
         <dependency>
             <groupId>org.mockito</groupId>
             <artifactId>mockito-junit-jupiter</artifactId>
-            <version>5.24.0</version>
+            <version>5.25.0</version>
             <scope>test</scope>
         </dependency>
 
@@ -647,7 +647,7 @@
                     <dependency>
                         <groupId>org.codehaus.mojo</groupId>
                         <artifactId>extra-enforcer-rules</artifactId>
-                        <version>1.12.1</version>
+                        <version>1.13.0</version>
                     </dependency>
                 </dependencies>
                 <executions>
